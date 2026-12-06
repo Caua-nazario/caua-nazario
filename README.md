@@ -19,6 +19,7 @@
 * 💼 Trabalho como repositor de estoque e busco minha primeira oportunidade em desenvolvimento — remoto, júnior ou estágio. Se a oportunidade certa vier, estou pronto para fazer essa transição.
 * 🧠 Aprendo na prática, construindo projetos — e valido o que construo com testes
 * 🌍 **Inglês A2/B1, em curso na Cultura Inglesa (3º módulo)** — estudando inglês para ler documentação, acompanhar cursos e trabalhar com times e clientes em inglês
+* ✈️ **Um dos meus grandes sonhos é trabalhar fora do Brasil**
 
 ---
 
