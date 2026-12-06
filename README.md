@@ -1,23 +1,24 @@
 # 👋 Olá, eu sou Cauã Xavier!
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=550&lines=Junior+Full+Stack+Developer;Estudante+de+ADS;Desenvolvedor+em+forma%C3%A7%C3%A3o" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=550&lines=Desenvolvedor+Python+J%C3%BAnior;Estudante+de+ADS+na+UNIFESO;Em+busca+da+primeira+vaga+remota" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Brasil-%F0%9F%87%A7%F0%9F%87%B7-green?style=for-the-badge" alt="Brasil" />
+  <img src="https://img.shields.io/badge/Dispon%C3%ADvel-para+vagas+j%C3%BAnior+e+est%C3%A1gio-7C3AED?style=for-the-badge" alt="Disponível para vagas júnior e estágio" />
+  <img src="https://img.shields.io/badge/Ingl%C3%AAs-A2%2FB1_%E2%80%A2_Cultura_Inglesa-0A66C2?style=for-the-badge" alt="Inglês A2/B1, Cultura Inglesa" />
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-* 🚀 Desenvolvedor Junior Full Stack
-* 🎓 Cursando **Análise e Desenvolvimento de Sistemas (2º período)**
-* 👋 Meu nome é **Cauã Nazário Xavier**, mas pode me chamar de **Cauã Xavier**
-* 💻 Interessado em desenvolvimento de software e tecnologia
-* 🧠 Gosto de aprender na prática e desenvolver projetos
-* 🚀 Meu objetivo é crescer profissionalmente na área de desenvolvimento de software
+* 🐍 **Desenvolvedor Python júnior**, em formação — foco em back-end: APIs REST, testes e bancos de dados relacionais
+* 🎓 Cursando **Análise e Desenvolvimento de Sistemas (2º período)** na **UNIFESO**
+* 💼 Trabalho como repositor de estoque e busco minha primeira oportunidade em desenvolvimento, **sem sair do emprego atual** — remoto, júnior ou estágio
+* 🧠 Aprendo na prática, construindo projetos — e valido o que construo com testes
+* 🌍 **Inglês A2/B1, em curso na Cultura Inglesa (3º módulo)** — estudando inglês para ler documentação, acompanhar cursos e trabalhar com times e clientes em inglês
 
 ---
 
@@ -28,54 +29,74 @@
     <img src="https://img.shields.io/badge/GitHub-Caua--nazario-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 
+  <a href="https://www.linkedin.com/in/caua-nazario-xavier-056917401">
+    <img src="https://img.shields.io/badge/LinkedIn-Cau%C3%A3%20Naz%C3%A1rio%20Xavier-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
   <a href="https://www.instagram.com/caua_xavier976">
     <img src="https://img.shields.io/badge/Instagram-caua__xavier976-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 
-  <a href="https://www.linkedin.com/in/caua-nazario-xavier-056917401">
-    <img src="https://img.shields.io/badge/LinkedIn-Cau%C3%A3%20Naz%C3%A1rio%20Xavier-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="mailto:cauanazario23@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-cauanazario23%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
 </p>
 
 ---
 
-## 🤖 Linguagens e Tecnologias
+## 🚀 Projetos em destaque
 
-<p align="left">
-  <img alt="HTML5" title="HTML5" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img alt="CSS3" title="CSS3" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img alt="JavaScript" title="JavaScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img alt="Git" title="Git" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img alt="GitHub" title="GitHub" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-</p>
+### 📚 StudyFlow — em andamento
+
+Plataforma web de planejamento de estudos: gera um plano semanal a partir do tempo disponível e dos prazos, organiza materiais por matéria e oferece simulados com cronômetro e correção. Login com 2FA, recuperação de senha por e-mail, grupos de estudo e módulo Enem com correção de redação por IA.
+
+**Destaques:** 373 testes automatizados · nota 100 no Lighthouse · correções após duas auditorias de segurança
+
+**Tecnologias:** Python · HTML · CSS · JavaScript · testes com Playwright
+
+> Desenvolvido integralmente por vibe coding, com IA generativa — concepção do produto, prompts, revisão do código gerado, testes e validação feitos por mim. Ainda não está no GitHub: estou finalizando os ajustes antes de publicar.
+
+### 🛒 E-commerce — MVP da UNIFESO
+
+Loja virtual desenvolvida em equipe como trabalho de MVP da faculdade (ADS, UNIFESO). O 2º período entregou o MVP de front-end; o 4º período será o MVP de back-end.
+
+**Resultado:** nota máxima na primeira avaliação
+
+**Time:** Cauã Nazário Xavier, Igor Souza, Yan, João Pedro, Fabio e Luan — o time se dividiu nas tarefas. Professor avaliador: Rodrigo Braga.
+
+**Tecnologias:** HTML · CSS · JavaScript · Git · GitHub
+
+🔗 [Ver projeto no GitHub](https://github.com/Caua-nazario/e-commerce) · [Roadmap do projeto](https://github.com/Caua-nazario/e-commerce/blob/main/ROADMAP.md)
+
+### 🐍 Projetos de Python — exercícios
+
+Coleção de scripts de estudo em Python (cadastro de alunos com login, sistema de aprovação escolar, conversor de temperaturas, calculadora e mais), organizados em um só repositório.
+
+🔗 [Ver python-projetos-iniciantes](https://github.com/Caua-nazario/python-projetos-iniciantes)
+
+---
+
+## 🛠️ Habilidades
+
+**Linguagens:** Python (orientação a objetos, arquivos, CSV e dicionários) · HTML · CSS · JavaScript (básico)
+
+**Back-end e dados:** APIs REST · bancos de dados relacionais (SQLite, noções) · testes automatizados
+
+**Ferramentas:** Git · GitHub · VS Code
+
+**IA generativa:** apoio ao estudo e à codificação, com revisão e validação do código gerado
+
+**Idiomas:** Português (nativo) · Inglês A2/B1 (em curso)
 
 ---
 
 ## 📚 Atualmente estudando
 
-* 🌐 HTML5
-* 🎨 CSS3
-* ⚡ JavaScript
-* 🐍 Python
+* 🐍 Python — orientação a objetos, APIs e testes
+* 🗄️ Bancos de dados relacionais e SQL
+* 🌐 HTML5 · CSS3 · JavaScript
 * 🔧 Git e GitHub
-* 💻 Desenvolvimento Web
-* 🧠 Lógica de Programação
-* 🏗️ Desenvolvimento de Sistemas
-
----
-
-## 🚀 Projetos
-
-### 🛒 E-commerce
-
-Projeto desenvolvido em equipe durante os estudos de desenvolvimento web.
-
-**Tecnologias utilizadas:**
-
-HTML • CSS • JavaScript • Git • GitHub
-
-🔗 [Ver projeto no GitHub](https://github.com/Caua-nazario/e-commerce)
+* 🧠 Lógica de programação e engenharia de requisitos
 
 ---
 
